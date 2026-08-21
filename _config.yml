@@ -13,7 +13,13 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-baseurl: "/academic-homepage" # the subpath of your site, e.g. /blog
+# baseurl: "/academic-homepage" # the subpath of your site, e.g. /blog
+title: Jessica Patricoski-Chavez, MS
+email: jessica_patricoski@brown.edu
+description: >-
+  PhD Candidate in Computational Biology at Brown University.
+baseurl: "" # Keep empty for username.github.io repositories
+url: "https://jessicapatricoski.github.io"
 
 # Build settings
 markdown: kramdown
