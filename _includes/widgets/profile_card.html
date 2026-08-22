@@ -1,21 +1,9 @@
 <div class="row">
     <div class="col">
         <div class="card border-0 shadow-sm bg-white">
-            <div class="card-body p-5">
+            <div class="card-body p-4">
                 <div class="row">
                     <div class="col">
-                        {% if site.data.profile.portrait_url %}
-                        <!-- When the screen is wider than md, float the portrait on the right -->
-                        <div class="figure float-right ml-4 mb-4 d-none d-md-block">
-                            <img 
-                                src="{{ site.data.profile.portrait_url | relative_url }}" 
-                                class="figure-img img-fluid img-thumbnail" 
-                                style="height: 200px;"
-                                data-toggle="tooltip" 
-                                data-placement="top" 
-                                title="{{ site.data.profile.portrait_caption }}">
-                        </div>
-                        {% endif %}
 
                         <div class="d-flex">
                             <div class="h1 font-weight-normal">
@@ -37,68 +25,119 @@
                             {{ position.name }}<br/>
                             {% endfor %}
                         </div>
-                        <div class="text-profile-bio mt-3" {% if site.data.profile.short_bio_text_justify %}style="text-align: justify;"{% endif %}>
-                            {{ site.data.profile.short_bio }}
-                        </div>
                         {% if site.data.profile.cv_link %}
                             <a target="_blank" href="{{ site.data.profile.cv_link | relative_url }}"><i class="fas fa-file-alt"></i> Curriculum Vitae</a> <br/>
                         {% endif %}
+ 
+                        <!-- CHANGED: contact links moved UP into this text column so they
+                             sit to the left of the portrait, directly under the CV link.
+                             (Previously they were in a separate row at the bottom of card-body.) -->
+                        <div class="row mt-3">
+                            <div class="col">
+                                <a class="pr-3" href="mailto:{{ site.data.profile.email | encode_email }}">
+                                    <i class="fas fa-at"></i> <span class="email-text">{{ site.data.profile.email | replace: "@", "(at)" }}</span>
+                                </a>
+ 
+                                {% if site.data.profile.gscholar %}
+                                {%- if site.data.profile.gscholar contains 'scholar.google' -%}
+                                {%- assign gscholar_url = site.data.profile.gscholar -%}
+                                {%- else -%}
+                                {%- assign gscholar_url = 'https://scholar.google.com/citations?user=' | append: site.data.profile.gscholar -%}
+                                {%- endif -%}
+                                <a class="pr-3 no-break" target="_blank" href="{{ gscholar_url }}">
+                                    <i class="fab fa-google"></i> Google Scholar
+                                </a>
+                                {% endif %}
+ 
+                                {% if site.data.profile.github %}
+                                <a class="pr-3 no-break" target="_blank" href="https://github.com/{{ site.data.profile.github }}">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                                {% endif %}
+ 
+                                {% if site.data.profile.wechat_qrcode %}
+                                <a class="pr-3 no-break" data-toggle="modal" data-target="#modal-wechat">
+                                    <i class="fab fa-weixin"></i> WeChat
+                                </a>
+                                {% endif %}
+ 
+                                {% if site.data.profile.researchgate %}
+                                <a class="pr-3 no-break" target="_blank" href="https://www.researchgate.net/profile/{{ site.data.profile.researchgate }}">
+                                    <i class="fab fa-researchgate"></i> ResearchGate
+                                </a>
+                                {% endif %}
+ 
+                                {% if site.data.profile.orcid %}
+                                <a class="pr-3 no-break" target="_blank" href="https://orcid.org/{{ site.data.profile.orcid }}">
+                                    <i class="fab fa-orcid"></i> ORCID
+                                </a>
+                                {% endif %}
+ 
+                                {% if site.data.profile.brownprofile %}
+                                <a class="pr-3 no-break" target="_blank" href="https://ccmb.brown.edu/people/{{ site.data.profile.brownprofile }}">
+                                    <i class="fab fa-brownprofile"></i> Brown
+                                </a>
+                                {% endif %}
+ 
+                                {% if site.data.profile.linkedin %}
+                                <a class="pr-3 no-break" target="_blank" href="https://www.linkedin.com/in/{{ site.data.profile.linkedin }}">
+                                    <i class="fab fa-linkedin"></i> LinkedIn
+                                </a>
+                                {% endif %}
+                            </div>
+                        </div>
+                        <!-- END CHANGED (moved links) -->
                     </div>
-        
+ 
+                    <!-- CHANGED: new right-hand column holding the large portrait.
+                         col-md-auto makes the column only as wide as the image,
+                         and d-none d-md-block hides it on mobile (mobile still gets
+                         the small circle up in the d-flex above). -->
+                    {% if site.data.profile.portrait_url %}
+                    <div class="col-md-auto d-none d-md-block">
+                        <figure class="figure">
+                            <img
+                                src="{{ site.data.profile.portrait_url | relative_url }}"
+                                class="figure-img img-fluid img-thumbnail"
+                                style="height: 200px;"
+                                data-toggle="tooltip"
+                                data-placement="top"
+                                title="{{ site.data.profile.portrait_caption }}">
+                        </figure>
+                    </div>
+                    {% endif %}
+                    <!-- END CHANGED (portrait column) -->
+ 
                 </div>
-                <hr />
-                <div class="row">
-                    <div class="col">
-                        <a class="pr-3" href="mailto:{{ site.data.profile.email | encode_email }}">
-                            <i class="fas fa-at"></i> <span class="email-text">{{ site.data.profile.email | replace: "@", "(at)" }}</span>
-                        </a>
+                <!-- CHANGED: the second row (which used to hold all the contact links
+                     spanning the full card width) has been deleted — those links now
+                     live inside the left text column above. -->
+            </div>
+        </div>
+    </div>
+</div>
 
-                        {% if site.data.profile.gscholar %}
-                        {%- if site.data.profile.gscholar contains 'scholar.google' -%}
-                        {%- assign gscholar_url = site.data.profile.gscholar -%}
-                        {%- else -%}
-                        {%- assign gscholar_url = 'https://scholar.google.com/citations?user=' | append: site.data.profile.gscholar -%}
-                        {%- endif -%}
-                        <a class="pr-3 no-break" target="_blank" href="{{ gscholar_url }}">
-                            <i class="fab fa-google-scholar"></i> Google Scholar
-                        </a>
-                        {% endif %}
-                        
-                        {% if site.data.profile.github %}
-                        <a class="pr-3 no-break" target="_blank" href="https://github.com/{{ site.data.profile.github }}">
-                            <i class="fab fa-github"></i> GitHub
-                        </a>
-                        {% endif %}
-
-                        {% if site.data.profile.wechat_qrcode %}
-                        <a class="pr-3 no-break" data-toggle="modal" data-target="#modal-wechat">
-                            <i class="fab fa-weixin"></i> WeChat
-                        </a>
-                        {% endif %}
-
-                        {% if site.data.profile.twitter %}
-                        <a class="pr-3 no-break" target="_blank" href="https://twitter.com/{{ site.data.profile.twitter }}">
-                            <i class="fab fa-twitter"></i> Twitter
-                        </a>
-                        {% endif %}
-
-                        {% if site.data.profile.linkedin %}
-                        <a class="pr-3 no-break" target="_blank" href="https://www.linkedin.com/in/{{ site.data.profile.linkedin }}">
-                            <i class="fab fa-linkedin"></i> LinkedIn
-                        </a>
-                        {% endif %}
-
-                        {% if site.data.profile.orcid %}
-                        <a class="pr-3 no-break" target="_blank" href="https://orcid.org/{{ site.data.profile.orcid }}">
-                            <i class="fab fa-orcid"></i> ORCID
-                        </a>
-                        {% endif %}
+<!-- CHANGED: entire new card below — a separate "About Me" card for the short bio.
+     - mt-3 on the outer row gives it spacing from the card above.
+     - mx-2 is on BOTH the <h6> and the bio <div> so the icon's left edge lines
+       up with the text underneath (this is the alignment fix vs. SL's version). -->
+{% if site.data.profile.short_bio %}
+<div class="row mt-3">
+    <div class="col">
+        <div class="card border-0 shadow-sm bg-white">
+            <div class="card-body p-4">
+                <div class="my-1">
+                    <h6 class="mx-2"><i class="fas fa-id-card"></i>&nbsp; About Me</h6>
+                    <div class="mx-2 text-profile-bio" {% if site.data.profile.short_bio_text_justify %}style="text-align: justify;"{% endif %}>
+                        {{ site.data.profile.short_bio }}
                     </div>
                 </div>
             </div>
-        </div>        
+        </div>
     </div>
 </div>
+{% endif %}
+<!-- END CHANGED -->
 
 {% if site.data.profile.wechat_qrcode %}
 <div class="modal fade" id="modal-wechat" tabindex="-1" aria-hidden="true">
