@@ -3,7 +3,7 @@ title:          "An Evaluation of Pretrained BERT Models for Comparing Semantic 
 date:           2022-01-14 00:00:00 +0000
 selected:       true
 pub:            "Studies in Health Technology and Informatics"
-pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Article</span>'
+pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Article</span> '
 pub_date:       "2022"
 # semantic_scholar_id: de25ad1040d6012e416f898493d4f9aeb66b0edc
 citations:      21

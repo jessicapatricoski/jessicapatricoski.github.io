@@ -3,7 +3,7 @@ title:          "Improving Data Quality in an Institutional Clinical Trial Data 
 date:           2022-07-29 00:00:00 +0000
 selected:       false
 pub:            "Johns Hopkins University"
-pub_last:       ' <span class="badge badge-pill badge-publication badge-warning">Thesis</span>'
+pub_last:       ' <span class="badge badge-pill badge-publication badge-warning">Thesis</span> '
 pub_date:       "2022"
 citations:      1
 abstract: >-

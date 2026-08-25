@@ -3,7 +3,7 @@ title:          "Recent trends in reporting and methodological rigor of non-infe
 date:           2025-05-28 00:00:00 +0000
 selected:       false
 pub:            "Journal of Clinical Oncology"
-pub_last:       ' <span class="badge badge-pill badge-publication badge-success">ASCO Abstract</span>'
+pub_last:       ' <span class="badge badge-pill badge-publication badge-success">ASCO Abstract</span> '
 pub_date:       "2025"
 # citations:      11
 abstract: >-

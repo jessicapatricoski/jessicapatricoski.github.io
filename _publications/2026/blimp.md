@@ -3,7 +3,7 @@ title:          "Multi-Modal Deep Learning-Based Model to Predict Burkitt Lympho
 date:           2026-06-01 00:00:00 +0000
 selected:       false
 pub:            "AMIA Joint Summits on Translational Science Proceedings"
-pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Article</span>'
+pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Article</span> '
 pub_date:       "2026"
 # semantic_scholar_id: eaec20e5446f1821124ca8907c9b8bee27cc9803
 abstract: >-

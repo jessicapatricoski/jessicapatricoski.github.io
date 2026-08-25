@@ -3,7 +3,7 @@ title:          "Predicting Flow Rate Escalation for Pediatric Patients on High 
 date:           2021-11-08 00:00:00 +0000
 selected:       true
 pub:            "Frontiers in Pediatrics"
-pub_last:       ' <span class="badge badge-pill badge-publication badge-primary">Co-first Author</span> <span class="badge badge-pill badge-publication badge-success">Article</span>'
+pub_last:       ' <span class="badge badge-pill badge-publication badge-primary">Co-first Author</span> <span class="badge badge-pill badge-publication badge-success">Article</span> '
 pub_date:       "2021"
 # semantic_scholar_id: 840e0d08e61582964814916b292cb6927b964be0
 citations:      8

@@ -3,7 +3,7 @@ title:          "A deep learning model to predict glioma recurrence using integr
 date:           2025-08-19 00:00:00 +0000
 selected:       true
 pub:            "Communications Medicine"
-pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Article</span>'
+pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Article</span> '
 pub_date:       "2025"
 # semantic_scholar_id: 359d391542af8cfc4facfd5565e10d980cee8e41
 citations:      11

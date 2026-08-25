@@ -3,7 +3,7 @@ title:          "Trends and opportunities in computable clinical phenotyping: A 
 date:           2023-03-16 00:00:00 +0000
 selected:       true
 pub:            "Journal of Biomedical Informatics"
-pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Article</span>'
+pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Article</span> '
 pub_date:       "2023"
 # semantic_scholar_id: 3537c3251b9224a1a43fc871e10a8737f5e8f0f3
 citations:      50

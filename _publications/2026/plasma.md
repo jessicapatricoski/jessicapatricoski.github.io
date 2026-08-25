@@ -3,7 +3,7 @@ title:          "A Multimodal Neural Network Model for Early Recurrence Predicti
 date:           2026-05-18 00:00:00 +0000
 selected:       true
 pub:            "bioRxiv"
-pub_last:       ' <span class="badge badge-pill badge-publication badge-warning">Preprint</span>'
+pub_last:       ' <span class="badge badge-pill badge-publication badge-warning">Preprint</span> '
 pub_date:       "2026"
 # semantic_scholar_id: 
 abstract: >-

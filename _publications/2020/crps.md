@@ -3,7 +3,7 @@ title:          "Management of CRPS secondary to preganglionic C8 nerve root avu
 date:           2020-08-29 00:00:00 +0000
 selected:       false
 pub:            "Surgical Neurology International"
-pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Case Report</span>'
+pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Case Report</span> '
 pub_date:       "2020"
 # semantic_scholar_id: 53ec2fd2d92792004254c2f4be8075385ab5bef4
 abstract: >-
