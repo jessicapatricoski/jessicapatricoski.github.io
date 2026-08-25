@@ -5,6 +5,7 @@ selected:   true
 venue:      "American Medical Informatics Association (AMIA) Annual Symposium"
 location:   "Atlanta, GA"
 type:       "Poster (pres. by Maytin)"
+cover:      /assets/images/covers/amia-logo2.avif
 abstract: >-
   Received the Distinguished Poster Award.
 authors:

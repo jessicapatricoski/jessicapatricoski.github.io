@@ -5,6 +5,7 @@ selected:   true
 venue:      "12th Annual National Cancer Institute (NCI) Informatics Technology for Cancer Research (ITCR) Meeting"
 location:   "Rockville, MD"
 type:       "Poster (pres. by Warner)"
+cover:      /assets/images/covers/itcr-logo.png
 authors:
   - Jessica A. Patricoski-Chavez
   - Harry S. Hochheiser

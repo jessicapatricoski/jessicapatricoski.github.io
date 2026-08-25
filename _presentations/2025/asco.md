@@ -5,6 +5,7 @@ selected:   true
 venue:      "American Society of Clinical Oncology (ASCO) Annual Meeting"
 location:   "Chicago, IL"
 type:       "Publication-only abstract"
+cover:      /assets/images/covers/asco-logo.png
 authors:
   - Aleenah Mohsin
   - Jessica Patricoski-Chavez

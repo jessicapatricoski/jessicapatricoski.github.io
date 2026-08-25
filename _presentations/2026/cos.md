@@ -5,6 +5,7 @@ selected:   true
 venue:      "Brown BioMed Celebration of Science"
 location:   "Providence, RI"
 type:       "Poster"
+cover:      /assets/images/covers/cos-logo.jpeg
 authors:
   - Jessica A. Patricoski-Chavez
   - Karma Hayek

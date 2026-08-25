@@ -5,6 +5,7 @@ selected:   true
 venue:      "American Medical Informatics Association (AMIA) Informatics Summit"
 location:   "Boston, MA"
 type:       "Poster"
+cover:      /assets/images/covers/amia-logo2.avif
 authors:
   - Jessica A. Patricoski
   - Jeremy L. Warner

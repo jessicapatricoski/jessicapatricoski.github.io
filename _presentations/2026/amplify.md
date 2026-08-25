@@ -5,6 +5,7 @@ selected:   true
 venue:      "2026 Amplify Informatics Conference"
 location:   "Denver, CO"
 type:       "Oral presentation (by Maytin)"
+cover:      /assets/images/covers/amplify-logo2.avif
 authors:
   - Avery C. Maytin
   - Jessica A. Patricoski-Chavez

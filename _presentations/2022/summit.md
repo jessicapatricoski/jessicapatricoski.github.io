@@ -5,6 +5,7 @@ selected:   true
 venue:      "American Medical Informatics Association (AMIA) Informatics Summit"
 location:   "Chicago, IL"
 type:       "Poster (pres. by Wang)"
+cover:      /assets/images/covers/amia-logo2.avif
 authors:
   - Liwei Wang
   - Huan He
