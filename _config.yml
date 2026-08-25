@@ -42,6 +42,7 @@ plugins:
 
 collections:
   - publications
+  - presentations
   # - news
   - showcase
   - posts
