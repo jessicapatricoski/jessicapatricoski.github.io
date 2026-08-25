@@ -7,8 +7,8 @@ pub_last:       ' <span class="badge badge-pill badge-publication badge-success"
 pub_date:       "2020"
 # semantic_scholar_id: 53ec2fd2d92792004254c2f4be8075385ab5bef4
 abstract: >-
-  Add.
-# cover:          /assets/images/covers/SNI-11-85-g001.jpg
+  Cover image from Callaway M, Spektor B (Sympathetic blocks: Stellate ganglion block. In: Banik RK, ed. <i>Anesthesiology In-Training Exam Review</i>. Springer; 2022:274). In this article, we discuss CRPS as a result of preganglionic cervical root avulsion and the impact of repeated stellate ganglion blocks on patient quality of life.
+cover:          /assets/images/covers/stellate_ganglion_block.webp
 authors:
   - Ramsis Ghaly
   - Armen Haroutunian
