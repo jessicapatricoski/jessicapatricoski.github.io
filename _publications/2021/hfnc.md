@@ -5,7 +5,8 @@ selected:       true
 pub:            "Frontiers in Pediatrics"
 pub_last:       ' <span class="badge badge-pill badge-publication badge-primary">Co-first Author</span> <span class="badge badge-pill badge-publication badge-success">Article</span>'
 pub_date:       "2021"
-semantic_scholar_id: 840e0d08e61582964814916b292cb6927b964be0
+# semantic_scholar_id: 840e0d08e61582964814916b292cb6927b964be0
+citations:      8
 abstract: >-
   We performed a retrospective, cohort study assessing children admitted for acute respiratory failure placed on high flow nasal cannula (HFNC) in the Johns Hopkins Children's Center PICU between January 2019-2020. The primary study outcome was discriminatory capacity of generated machine learning algorithms to predict HFNC flow rate escalations as compared to each other and ROX indices.
 cover:          /assets/images/covers/fped-09-734753-g0008.webp
