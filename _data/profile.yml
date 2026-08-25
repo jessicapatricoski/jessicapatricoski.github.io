@@ -12,40 +12,47 @@ positions:
 
 
 email: "jessica_patricoski@brown.edu"
-# cv_link: link-to-your-cv-file
+cv_link: assets/cv/CV-2026.pdf
 gscholar: Ahx7q8YAAAAJ 
 github: jessicapatricoski
 linkedin: jessica-patricoski
 researchgate: Jessica-Patricoski-Chavez
 # brownprofile: jessica-patricoski
 orcid: 0000-0003-4149-4150
+# curriculumvitae: /assets/cv/CV_2026.pdf
 
-short_bio_text_justify: false
+short_bio_text_justify: true
 short_bio: >-
   <p>
-    I'm a 5th-year PhD Candidate in Computational Biology at <a href="https://ccmb.brown.edu/" target="_blank">Brown University</a> under the advisement of Dr. Ece Uzun. is a cat with white fur combined with fur of some other colour, for example solid black, tabby, or colourpointed.
+    I'm a 5th-year PhD Candidate in <b>Computational Biology</b> at <b><a href="https://ccmb.brown.edu/" target="_blank">Brown University</a></b> under the advisement of <a href="https://vivo.brown.edu/display/dgamsiz" target="_blank">Dr. Ece Uzun</a>. My doctoral work primarily concerns predictive cancer modeling using deep learning and multimodal genomic data. I specialize in three cancer types: <b>glioma</b>, <b>lung adenocarcinoma</b>, and <b>breast cancer</b> (ductal and lobular carcinoma).
   </p>
   <p>
-    There are various patterns of a bicolour cat. These range from the Van-patterned (colour on the crown of the head 
-    and the tail only) to a solid colour with a throat locket or medallion. Bicolour coats are found in many cat breeds, 
-    as well as being common in domestic longhair and domestic shorthair cats.
+    As an undergraduate, I had the opportunity to work both as a <b>Neurosurgical Research Intern</b> for <a href="https://scholar.google.com/citations?user=5zqkS3sAAAAJ&hl=en" target="_blank">Dr. Ramsis Ghaly</a> and as a <b>Pediatric Medical Technician</b>. My experiences in clinical care inspired my graduate education, and I found my passion in developing tools that utilize explainable computational modeling to advance antineoplastic therapies and improve patient outcomes. Some of my interests include <b>cancer informatics</b>, <b>translational bioinformatics</b>, <b>personalized medicine</b>, and <b>pharmacogenomics</b>. Outside of research, I love to read, crochet, take yoga classes, and build LEGO sets. I also have two cats and speak conversational Spanish.
   </p>
 
-portrait_url: /assets/images/photos/portrait.jpg
-portrait_caption: >-
-  Photo by Manja Vitolic on Unsplash (this caption is optional, comment it out to disable).
+portrait_url: /assets/images/photos/portrait2.jpg
+# portrait_caption: >-
+#   Photo by Manja Vitolic on Unsplash (this caption is optional, comment it out to disable).
 
 education:
-- name: Massachusetts Institute of Technology
-  logo: /assets/images/badges/MIT_Social_circle.png
+- name: Brown University
+  logo: /assets/images/badges/brown_crest3.png
   position: >- 
-    Department of Electrical Engineering and Computer Science <br/>
-    Ph.D. Student
-  date: Sep. 2024 - present
-- name: Peking University
-  logo: /assets/images/badges/PKU_red.png
-  position: B.S. in Computer Science
-  date: Sep. 2019 - Jul. 2021
+    PhD, Computational Biology<br/>
+    Advisor: Ece Uzun
+  date: Sep. 2022 - present
+- name: Johns Hopkins University School of Medicine
+  logo: /assets/images/badges/H_dome.png
+  position: >-
+    MS, Health Sciences Informatics Research<br/>
+    Advisor: Taxiarchis Botsis
+  date: Aug. 2020 - May 2022
+- name: Texas Christian University
+  logo: /assets/images/badges/tcu-1-logo-svg-vector.svg
+  position: >-
+    BA, Mathematics, <i>cum laude</i><br/>
+    Minor in Sociology
+  date: Aug. 2015 - May 2020
 
 # experience:
 # - name: Peking University
@@ -54,9 +61,13 @@ education:
 #   date: Sep. 2019 - Jul. 2021
 
 awards:
-- name: Award Name 2
-  date: 2024
-- name: Award Name 1 
+- name: <a href="https://reporter.nih.gov/search/9SBeOdj0YkOvMOkM69YRBg/project-details/11315324" target="_blank">NIH F31 Ruth L. Kirschstein NRSA Individual Predoctoral Fellowship</a>, NCI
+  date: 2026-2028
+- name: Sorin Istrail Pastiche Pie Award (CSCI 2810), Brown University
+  date: 2022
+- name: <a href="https://x.com/Hopkins_MTB/status/1450222601108918272" target="_blank">Best Student Paper Award</a>, 19th ICIMTH
   date: 2021
-- name: A quick brown fox jumps over the lazy dog and runs away award
+- name: GSA Representative Faculty Nomination, JHU SOM Biomedical Informatics and Data Science
   date: 2021
+- name: Pi Mu Epsilon Faculty Nomination, TCU Department of Mathematics
+  date: 2020
