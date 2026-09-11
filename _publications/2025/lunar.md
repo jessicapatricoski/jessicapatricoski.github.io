@@ -6,7 +6,7 @@ pub:            "Communications Medicine"
 pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Article</span> '
 pub_date:       "2025"
 # semantic_scholar_id: 359d391542af8cfc4facfd5565e10d980cee8e41
-citations:      11
+citations:      13
 abstract: >-
   This study introduces gLioma recUrreNce Attention-based classifieR (LUNAR), a deep learning-based model to predict early versus late glioma recurrence by integrating clinical, genomic, and mRNA expression data from patients with primary grade II-IV gliomas.
 cover:          /assets/images/covers/lunar.png
